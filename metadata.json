@@ -1,0 +1,6 @@
+{
+  "name": "Proof-of-Business (PoB)",
+  "description": "A Bitcoin-Native Business Passport System for Informal MSMEs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
